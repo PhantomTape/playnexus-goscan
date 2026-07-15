@@ -1,0 +1,43 @@
+{
+  "name": "playnexus-goscan",
+  "version": "3.0.0",
+  "description": "Play Nexus GoScan – prismatic host and port lattice on Next.js 14",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "keywords": [
+    "goscan",
+    "network-scanner",
+    "port-scanner",
+    "security"
+  ],
+  "author": "Play Nexus",
+  "license": "MIT",
+  "dependencies": {
+    "@react-three/drei": "^9.121.0",
+    "@react-three/fiber": "^9.0.0",
+    "clsx": "^2.1.1",
+    "framer-motion": "^11.0.0",
+    "lucide-react": "^0.460.0",
+    "next": "14.2.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.166.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.45",
+    "tailwindcss": "^3.4.14",
+    "typescript": "^5.6.3",
+    "eslint": "^9.12.0",
+    "eslint-config-next": "14.2.5"
+  }
+}
